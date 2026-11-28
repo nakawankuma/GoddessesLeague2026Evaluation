@@ -129,9 +129,23 @@
     "blue-goddesses-なつぽい&梨杏-刀羅ナツコ&琉悪夏": "lose",
     "blue-goddesses-刀羅ナツコ&琉悪夏-なつぽい&梨杏": "win",
     "blue-goddesses-八神蘭奈&鉄アキラ-ダーク・シルエタ&バルキリア": "lose",
-    "blue-goddesses-ダーク・シルエタ&バルキリア-八神蘭奈&鉄アキラ": "win"
+    "blue-goddesses-ダーク・シルエタ&バルキリア-八神蘭奈&鉄アキラ": "win",
+    "red-goddesses-星来芽依&儛島エマ-安納サオリ&フワちゃん": "win",
+    "red-goddesses-安納サオリ&フワちゃん-星来芽依&儛島エマ": "lose",
+    "blue-goddesses-八神蘭奈&鉄アキラ-小波&吏南": "lose",
+    "blue-goddesses-小波&吏南-八神蘭奈&鉄アキラ": "win",
+    "blue-goddesses-妃南&レディ・C-鈴季すず&山下りな": "lose",
+    "blue-goddesses-鈴季すず&山下りな-妃南&レディ・C": "win",
+    "blue-goddesses-ダーク・シルエタ&バルキリア-刀羅ナツコ&琉悪夏": "win",
+    "blue-goddesses-刀羅ナツコ&琉悪夏-ダーク・シルエタ&バルキリア": "lose",
+    "blue-goddesses-飯田沙耶&林下詩美-なつぽい&梨杏": "win",
+    "blue-goddesses-なつぽい&梨杏-飯田沙耶&林下詩美": "lose",
+    "red-goddesses-羽南&月山和香-舞華&HANAKO": "lose",
+    "red-goddesses-舞華&HANAKO-羽南&月山和香": "win",
+    "red-goddesses-さくらあや&玖麗さやか-渡辺桃&上谷沙弥": "lose",
+    "red-goddesses-渡辺桃&上谷沙弥-さくらあや&玖麗さやか": "win"
   },
   "version": "1.0",
-  "lastUpdate": "2026-11-23T15:41:18.263Z",
-  "totalMatches": 130
+  "lastUpdate": "2026-11-28T12:29:02.514Z",
+  "totalMatches": 144
 }
