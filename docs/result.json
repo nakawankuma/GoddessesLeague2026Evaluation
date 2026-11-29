@@ -143,9 +143,12 @@
     "red-goddesses-羽南&月山和香-舞華&HANAKO": "lose",
     "red-goddesses-舞華&HANAKO-羽南&月山和香": "win",
     "red-goddesses-さくらあや&玖麗さやか-渡辺桃&上谷沙弥": "lose",
-    "red-goddesses-渡辺桃&上谷沙弥-さくらあや&玖麗さやか": "win"
+    "red-goddesses-渡辺桃&上谷沙弥-さくらあや&玖麗さやか": "win",
+    "tournament-red-sf": "win",
+    "tournament-blue-sf": "lose",
+    "tournament-final": "win"
   },
   "version": "1.0",
-  "lastUpdate": "2026-11-28T12:29:02.514Z",
-  "totalMatches": 144
+  "lastUpdate": "2026-11-29T15:48:48.553Z",
+  "totalMatches": 147
 }
